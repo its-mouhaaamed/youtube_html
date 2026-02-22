@@ -1,0 +1,128 @@
+body{
+    background-color: white;
+}
+.contenus {
+    display: flex;
+    gap: 50px;
+    margin-left: 90px;
+    margin-top: -130px;
+    align-items: center;
+    top: 56px;
+    border-bottom: 4px;
+    padding-bottom:15px;
+}
+.contenus button {
+    border: #f8f8f8;
+    border-radius: 10px;
+    width: 200px;
+    height: 34px;
+    color: black;
+    font-size: 15px;
+    font-weight: bold;
+    display: flex;
+}
+.contenus a {
+    text-decoration: none;
+    color: black;
+}
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 17px;
+    flex: 0.6px;
+}
+header div {
+    height: 20px;
+    align-items: center;
+    display: flex;
+
+}
+header img {
+    margin-left: 17px;
+}
+video {
+    width: 290px;    
+    border-radius: 12px;         
+    background-color:black;
+    margin-left: 149px;
+}
+.research {
+    width: 65px;
+    height: 40px;
+    background-color: #f8f8f8;
+    border: 1px solid #ccc;
+    border-left: none;
+    border-radius: 0 40px 40px 0; 
+}
+.vocal {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: none;
+    background-color: #f2f2f2;
+    margin-right: auto; 
+    margin-left: 10px;
+}
+.premier-ranger{
+    display: flex;
+}
+.P-center {
+    display: flex;
+    align-items: center;
+    flex: 0 1 600px; 
+    margin: 0 40px; 
+}
+.P-center input {
+    width: 100%;
+    height: 40px;
+    padding: 0 15px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+}   
+.P-right {
+    display: flex;
+    align-items: center;
+    gap: 15px; 
+}
+
+.P-right button {
+    background: none;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 20px;
+}
+
+.P-right button:hover {
+    background-color: #f2f2f2; 
+}
+.profil {
+    width: 36px;
+    height: 36px;
+    background-color:green;
+    color: white;
+    border-radius: 50%; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    cursor: pointer;
+    font-family: sans-serif;
+}
+.deuxieme-ranger{
+    display: flex;
+    align-items: center;
+    margin-top:80px
+}
+
+
+
+
+
+
+
+
+
+
